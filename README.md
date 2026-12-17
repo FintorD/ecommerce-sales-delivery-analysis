@@ -134,16 +134,14 @@ Found during profiling, and handled explicitly:
 ## Repository structure
 
 ```
-├── sql/
+├── Olist_Ecommerce
 │   ├── 01_raw_layer.sql
 │   ├── 02_profiling.sql
 │   ├── 03_clean_layer.sql
 │   ├── 04_model_layer.sql
 │   ├── 05_quality_checks.sql
-│   └── 06_targets_base.sql
-├── excel/
-│   └── Target.xlsx
-├── powerbi/
+│   ├── 06_targets_base.sql
+│   ├── Target.xlsx
 │   └── Project_Visual.pbix
 └── README.md
 ```
